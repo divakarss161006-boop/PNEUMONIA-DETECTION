@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+tensorflow==2.15.0
+opencv-python
+numpy
+Pillow
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
+sqlalchemy
